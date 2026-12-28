@@ -29,10 +29,11 @@ How to use it:
 3. Open the laser tag website, select your game mode and hit start.
 
 CAD and enclosure:
-3D Model (STEP) - [CAD/circuit-diagram.png](CAD/circuit-diagram.png)
+
+ - 3D Model (STEP) - [CAD/Laser-Tag-Final.step](CAD/Laser-Tag-Final.step)
 
  
-Tinkercad source (view on tinker CAD) -https://www.tinkercad.com/things/fwr9DaKpkKH-laser-tag-final?sharecode=hObH7i3966QQ0jez7I4eA8iEFunc4zkHgT2Z7cgJeh0
+ - Tinkercad source (view on tinker CAD) -https://www.tinkercad.com/things/fwr9DaKpkKH-laser-tag-final?sharecode=hObH7i3966QQ0jez7I4eA8iEFunc4zkHgT2Z7cgJeh0
 
 Repo Contents and Media:
 PCB/ - PCB source files and Gerber archive
