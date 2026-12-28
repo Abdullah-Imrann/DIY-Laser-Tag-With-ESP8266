@@ -49,7 +49,7 @@ IMPORTANT MEDIA/ASSETS TO VIEW:
  - Complete 3D annotated case view along with components inside. 
 images/
 
-[images/finishedVestIMG.png](images/finishedVestIMG.png) 
+[images/finishedVestIMG.jpg](images/finishedVestIMG.jpg) 
 
 - 3D annotated vest view
 
