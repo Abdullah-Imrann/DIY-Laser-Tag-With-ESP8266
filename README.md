@@ -17,10 +17,20 @@ While the trigger is pressed, the laser module turns on (via a 2N2222 transistor
 
 The indicator LED blinks while it's connecting to WiFi and turns solid once connected. 
 If it fails to connect to any network withing 30 seconds then it starts blinking very quickly which means that it's hosting its own hotspot and you can connect to it and allow it to connect to any network of your choice by entering an SSID and password which means it's 100% portable and can be played anywhere (you can even connect it to your phones hotspot). 
+Alternatively, you can press and hold the trigger whole turning the gun on so it boots on hotspot mode. 
 
 CAD design (Tinkercad) - https://www.tinkercad.com/things/fwr9DaKpkKH-laser-tag-final?sharecode=hObH7i3966QQ0jez7I4eA8iEFunc4zkHgT2Z7cgJeh0
 
 How to use it:
 1. Plug the batteries in and shut the lid.
-2. Wait for the LED on top to turn solid or connect to it's hotspot (Laser
+2. Wait for the LED on top to turn solid or connect to it's hotspot (LaserTag-<P1/P2>-Setup) and choose your own network to connect to.
+3. Open the laser tag website, select your game mode and hit start.
 
+
+Media:
+PCB/ - PCB source files and Gerber archive
+firmware/ - Full device/ESP code 
+BOM.csv - Matching bill of materials
+CAD/ - .step assembly
+IMPORTANT MEDIA/ASSETS TO VIEW
+images/
