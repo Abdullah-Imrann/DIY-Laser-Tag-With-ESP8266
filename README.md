@@ -23,15 +23,18 @@ If it fails to connect to any network withing 30 seconds then it starts blinking
 
 Alternatively, you can press and hold the trigger whole turning the gun on so it boots on hotspot mode. 
 
-CAD design (Tinkercad) - https://www.tinkercad.com/things/fwr9DaKpkKH-laser-tag-final?sharecode=hObH7i3966QQ0jez7I4eA8iEFunc4zkHgT2Z7cgJeh0
-
 How to use it:
 1. Plug the batteries in and shut the lid.
 2. Wait for the LED on top to turn solid or connect to it's hotspot (LaserTag-<P1/P2>-Setup) and choose your own network to connect to.
 3. Open the laser tag website, select your game mode and hit start.
 
+CAD and enclosure:
+3D Model (STEP) - [CAD/circuit-diagram.png](CAD/circuit-diagram.png)
 
-Media:
+ 
+Tinkercad source (view on tinker CAD) -https://www.tinkercad.com/things/fwr9DaKpkKH-laser-tag-final?sharecode=hObH7i3966QQ0jez7I4eA8iEFunc4zkHgT2Z7cgJeh0
+
+Repo Contents and Media:
 PCB/ - PCB source files and Gerber archive
 firmware/ - Full device/ESP code 
 BOM.csv - Matching bill of materials
@@ -42,4 +45,18 @@ IMPORTANT MEDIA/ASSETS TO VIEW:
  - Complete 3D annotated case view along with components inside. 
 images/
 
-[]()
+[images/finishedVestIMG.png](images/finishedVestIMG.png) 
+
+- 3D annotated vest view
+
+[images/PCB.jpg](images/PCB.jpg) and [images/PCBFinalIMG.png](images/PCBFinalIMG.png)
+
+- Final PCB image. Has 30 pins in the centre for the ESP (15 on either side). 5, 2 pin screw terminal blocks for the 4 components (laser module, IR LED, indicator LED and microswitch) + 1 for the power coming from the batteries. And 1, 3 pin screw terminal block for the TSOP Module.
+
+[images/circuit-diagram.png](images/circuit-diagram.png)
+
+- Complete circuit diagram of the prototype, nothing has changed, only put into the form of a PCB.
+
+[images/webSS1.png](images/webSS1.png) and [images/webSS2.png](images/webSS2.png)  
+
+- Screenshots of the fully functioning realtime scoreboard website
