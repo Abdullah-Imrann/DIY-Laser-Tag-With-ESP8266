@@ -7,8 +7,6 @@ A complete DIY Laser Tag System with realtime scoreboard and different game mode
 
 My siblings and cousins went laser tag once and my younger bros found it really fun but I found it a little expensive so thought of building it by myself at home so we can play anywhere, anytime. 
 
-AI Disclosure - AI helped with the firmware
-
 **How it works:**
 
 Principle - When the TSOP sensor senses IR Light from the IR LED (at 38kHz) it registers a hit. 
@@ -77,4 +75,6 @@ images/
 
 **Journal**
 [journal.md](journal.md)
+
+**AI Disclosure - AI helped with the firmware**
 
