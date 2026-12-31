@@ -5,6 +5,8 @@ A complete DIY Laser Tag System with realtime scoreboard and different game mode
 
 **Full disclosure: the firmware is currently fully AI-generated because I'm still learning to code it.**
 
+**Everything else is done by me.**
+
 **Why I Built It:**
 
 My siblings and cousins went laser tag once and my younger bros found it really fun but I found it a little expensive so thought of building it by myself at home so we can play anywhere, anytime. 
